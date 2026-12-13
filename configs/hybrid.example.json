@@ -1,0 +1,6 @@
+{
+  "extractor_model": "REPLACE_WITH_AVAILABLE_DEEPSEEK_MODEL_ID",
+  "verifier_model": "REPLACE_WITH_AVAILABLE_DEEPSEEK_MODEL_ID",
+  "timeout_seconds": 60,
+  "retries": 2
+}
