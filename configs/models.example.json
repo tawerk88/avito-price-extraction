@@ -1,0 +1,6 @@
+{
+  "Goods": {"model_dir": "../models/qa_goods", "threshold": "SET_FROM_CATEGORY_BEST_JSON"},
+  "Realty": {"model_dir": "../models/qa_realty", "threshold": "SET_FROM_CATEGORY_BEST_JSON"},
+  "Services": {"model_dir": "../models/best_services", "threshold": "SET_FROM_SELECTION_JSON"},
+  "Transport": {"model_dir": "../models/qa_transport", "threshold": "SET_FROM_CATEGORY_BEST_JSON"}
+}

@@ -1,0 +1,61 @@
+{
+  "description": "Historical, manually reviewed Services overrides for this individual dataset only.",
+  "baseline_content_sha256": "989415a63c24e02ae82943639451587a16b7d92aacb3d4b79ded5b1abac357d5",
+  "final_content_sha256": "dbea1610a30f19ff2f977de88d85020cca1ba5130d787cfa66e7f1fce4fb9f71",
+  "overrides": [
+    {
+      "chat_id": "52120328838",
+      "expected_price": "17т",
+      "new_price": "NONE",
+      "reason": "Examples of unwanted fees, not accepted buyer offers."
+    },
+    {
+      "chat_id": "83947070821",
+      "expected_price": "14900",
+      "new_price": "NONE",
+      "reason": "Processor model number, not a monetary amount."
+    },
+    {
+      "chat_id": "27125427111",
+      "expected_price": "30\\uD83D\\uDE05",
+      "new_price": "30",
+      "reason": "Remove an escaped emoji sequence attached to the amount."
+    },
+    {
+      "chat_id": "92178335636",
+      "expected_price": "6",
+      "new_price": "NONE",
+      "reason": "Explicitly rejected price, no alternative buyer amount."
+    },
+    {
+      "chat_id": "40788077751",
+      "expected_price": "2000000",
+      "new_price": "NONE",
+      "reason": "Loan principal, not the price of the service."
+    },
+    {
+      "chat_id": "79045477866",
+      "expected_price": "700р",
+      "new_price": "NONE",
+      "reason": "Separate delivery fee, not the product price."
+    },
+    {
+      "chat_id": "38895343738",
+      "expected_price": "NONE",
+      "new_price": "2500",
+      "reason": "Direct buyer offer previously missed; seller refusal does not invalidate the offer."
+    },
+    {
+      "chat_id": "31368715306",
+      "expected_price": "5",
+      "new_price": "10",
+      "reason": "Select the higher of two explicitly named service budgets; do not sum them."
+    },
+    {
+      "chat_id": "27944488936",
+      "expected_price": "80",
+      "new_price": "NONE",
+      "reason": "Item width, not a price."
+    }
+  ]
+}
